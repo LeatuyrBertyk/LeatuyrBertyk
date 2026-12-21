@@ -1,127 +1,108 @@
-<div align="center">
-<img src="https://github.com/LeatuyrBertyk/LeatuyrBertyk/blob/main/ascii-art-text.png" width="800" alt="GitHub Profile Views"/>
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="Gia-Loc Phan (@LeatuyrBertyk) — Mathematics, Artificial Intelligence, and Cryptography" src="./assets/banner-light.svg" width="100%">
+  </picture>
+</p>
 
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Gia+Loc+Phan!;" />
-</h1>
-
-<h2>✨ About Me ✨</h2>
-
-🎓 I am an undergraduate student with a deep passion on Mathematics and Computer Science.
-
-- 22 - 25: Hoang Le Kha high school for the Gifted, Tay Ninh, Vietnam
-- 3rd Prize: Vietnam Mathematical Olympiad 2025
-- 25 - ?: Honors Program FIT at VNUHCM - University of Science
-
-My interests:
-
-- Mathematics, especially Algrebra and Number Theory
-- AI, Machine Learning, Deep Learning
-- Cryptography
-
-💻 I am actively learning so I have tried my best to finish my university program at HCMUS. Furthermore, I also want to widen my network and explore more about current major technology trends.  
-
-<img src="https://komarev.com/ghpvc/?username=leatuyrBertyk&style=for-the-badge" width="160" alt="GitHub Profile Views"/> <img alt="followers" title="Follow me on Github" src="https://custom-icon-badges.herokuapp.com/github/followers/LeatuyrBertyk?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/>
+<p align="center">
+  <a href="mailto:phangialoc07@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/gia-loc-phan-256510304/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn">
+  </a>
+  &nbsp;
+  <a href="https://github.com/LeatuyrBertyk">
+    <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
 
 ---
 
-<div align="center">
-    
-[![My GitHub stats](https://beautiful-github-homepage.vercel.app/api?username=LeatuyrBertyk&show_icons=true&theme=transparent)](https://github.com/ishandutta2007/beautiful-github-homepage) [![Top Langs](https://beautiful-github-homepage.vercel.app/api/top-langs/?username=LeatuyrBertyk&show_icons=true&theme=transparent)](https://github.com/ishandutta2007/beautiful-github-homepage)
+## About
 
-</div>
+I am an undergraduate student in the Honors Program, Faculty of Information Technology (FIT) at VNUHCM – University of Science (HCMUS).
 
+Grounded in competitive mathematics, my work and studies focus on the intersection of Pure-mathematics, Deep learning, and Cryptography. I am driven by a commitment to rigorous theoretical foundations while building practical expertise across modern computing and AI systems.
+
+## Research & Academic interests
+
+- **Mathematics** - Algebra and Number Theory
+- **Artificial Intelligence** - Machine Learning, Deep Learning and Agentic AI
+- **Cryptography** - Mathematical foundations and modern cryptographic systems
+
+## Education & Honors
+
+| Period             | Institution / Distinction                                                                             |
+| :----------------- | :---------------------------------------------------------------------------------------------------- |
+| **2025 – Present** | **VNUHCM – University of Science (HCMUS)**<br>Honors Program, Faculty of Information Technology (FIT) |
+| **2025**           | **Vietnam Mathematical Olympiad (VMO 2025)**<br>Third Prize                                           |
+| **2022 – 2025**    | **Hoang Le Kha High School for the Gifted**<br>Tay Ninh, Vietnam                                      |
+
+## Technical stack
+
+**Languages**
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-283593?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+
+**ML & Scientific computing**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+
+**Tools & Environment**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
+![Vim](https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
+
+## GitHub analytics
+
+<p align="center">
+  <a href="https://github.com/LeatuyrBertyk?tab=followers">
+    <img src="https://img.shields.io/github/followers/LeatuyrBertyk?style=for-the-badge&amp;label=Followers&amp;logo=github&amp;logoColor=white&amp;color=0969da&amp;labelColor=24292F" alt="GitHub Followers">
+  </a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=LeatuyrBertyk&amp;style=for-the-badge&amp;color=0969da&amp;label=Profile+Views" alt="Profile Views">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=LeatuyrBertyk&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=0d1117&amp;border_color=30363d&amp;title_color=58a6ff&amp;icon_color=58a6ff&amp;text_color=c9d1d9&amp;ring_color=58a6ff&amp;border_radius=10">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=LeatuyrBertyk&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=ffffff&amp;border_color=d0d7de&amp;title_color=0969da&amp;icon_color=0969da&amp;text_color=24292f&amp;ring_color=0969da&amp;border_radius=10">
+    <img height="170" alt="Gia-Loc Phan's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=LeatuyrBertyk&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=ffffff&amp;border_color=d0d7de&amp;title_color=0969da&amp;icon_color=0969da&amp;text_color=24292f&amp;ring_color=0969da&amp;border_radius=10">
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=LeatuyrBertyk&amp;layout=compact&amp;langs_count=8&amp;bg_color=0d1117&amp;border_color=30363d&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;border_radius=10">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=LeatuyrBertyk&amp;layout=compact&amp;langs_count=8&amp;bg_color=ffffff&amp;border_color=d0d7de&amp;title_color=0969da&amp;text_color=24292f&amp;border_radius=10">
+    <img height="170" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LeatuyrBertyk&amp;layout=compact&amp;langs_count=8&amp;bg_color=ffffff&amp;border_color=d0d7de&amp;title_color=0969da&amp;text_color=24292f&amp;border_radius=10">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=LeatuyrBertyk&amp;background=0d1117&amp;border=30363d&amp;ring=58a6ff&amp;fire=58a6ff&amp;currStreakLabel=58a6ff&amp;currStreakNum=f0f6fc&amp;sideNums=f0f6fc&amp;sideLabels=c9d1d9&amp;dates=8b949e&amp;stroke=30363d&amp;border_radius=10">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=LeatuyrBertyk&amp;background=ffffff&amp;border=d0d7de&amp;ring=0969da&amp;fire=0969da&amp;currStreakLabel=0969da&amp;currStreakNum=1f2328&amp;sideNums=1f2328&amp;sideLabels=24292f&amp;dates=57606a&amp;stroke=d0d7de&amp;border_radius=10">
+    <img alt="GitHub Contribution Streak" src="https://streak-stats.demolab.com?user=LeatuyrBertyk&amp;background=ffffff&amp;border=d0d7de&amp;ring=0969da&amp;fire=0969da&amp;currStreakLabel=0969da&amp;currStreakNum=1f2328&amp;sideNums=1f2328&amp;sideLabels=24292f&amp;dates=57606a&amp;stroke=d0d7de&amp;border_radius=10">
+  </picture>
+</p>
 
 ---
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&random=false&width=435&lines=Gia+Loc+Phan" alt="PGL" /></a>
-  <a href="https://github.com/LeatuyrBertyk/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?lines=Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" /></a>
+  <sub>Open to academic discussions, research collaborations, and connecting with peers in Mathematics, AI, and Cryptography.</sub>
 </p>
-
-<div align="center">
-    
-  [![(Gmail Badge)](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:phangialoc07@gmail.com)
-  [![(Facebook Badge)](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/phan.gia.loc.440074/)
-  [![(LinkedIn Badge)](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gia-loc-phan-256510304/)
-
-</div>
-
-<h2>💻 Programming Languages </h2>
-<div style="display: flex; align-items: flex-start; justify-content: center;">
-<table align="center">
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="Cpp Icon" width="45" height="45" />
-      <br>C++
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=c" width="45" height="45" alt="C Icon" />
-      <br>C
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=py" width="45" height="45" alt="Python Icon" />
-      <br>Python
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=r" width="45" height="45" alt="R Icon" />
-      <br>R
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=matlab" width="45" height="45" alt="Matlab Icon" />
-      <br>Matlab
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=latex" alt="LaTeX Icon" width="45"/>
-      <br>LaTeX
-    </td>
-    <td align="center" width="96">
-        <img src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png" width="48" height="48" alt="Git Icon" />
-      <br>Git
-    </td>
-</table>
-</div>
-
-<h2>💻 Tools and Libraries </h2>
-<div style="display: flex; align-items: flex-start; justify-content: center;">
-<table align="center">
-    <td align="center" width="96">
-      <a href="#macropower-tech">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="Github Icon" width="45" height="45" />
-      </a>
-      <br>Github
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=vim" alt="Vim Editor Icon" width="45"/>
-      <br>VIM
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=vscode" width="45" height="45" alt="VsCode Icon" />
-      <br>VsCode
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=numpy" width="45" height="45" alt="Numpy Icon" />
-      <br>Numpy
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=pandas" width="45" height="45" alt="Pandas Icon" />
-      <br>Pandas
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=matplotlib" width="45" height="45" alt="Matplotlib Icon" />
-      <br>Matplotlib
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=tensorflow" width="45" height="45" alt="Tensorflow Icon" />
-      <br>Tensorflow
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=pytorch" width="45" height="45" alt="Pytorch Icon" />
-      <br>Pytorch
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=sklearn" width="45" height="45" alt="Scikit-learn Icon" />
-      <br>Scikit-learn
-    </td>
-</table>
-</div>
