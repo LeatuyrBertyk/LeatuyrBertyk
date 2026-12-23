@@ -26,13 +26,12 @@
 
 I am an undergraduate student in the Honors Program, Faculty of Information Technology (FIT) at VNUHCM – University of Science (HCMUS).
 
-Grounded in competitive mathematics, my work and studies focus on the intersection of Pure-mathematics, Deep learning, and Cryptography. I am driven by a commitment to rigorous theoretical foundations while building practical expertise across modern computing and AI systems.
+Grounded in competitive mathematics, my work and studies focus on the intersection of Pure-mathematics, Machine Learning, and Deep learning. I am driven by a commitment to rigorous theoretical foundations while building practical expertise across modern computing and AI systems.
 
 ## Research & Academic interests
 
-- **Mathematics** - Algebra and Number Theory
+- **Mathematics** - Algebra, Number Theory, Calculus, Probability & Statistics, and Linear algebra.
 - **Artificial Intelligence** - Machine Learning, Deep Learning and Agentic AI
-- **Cryptography** - Mathematical foundations and modern cryptographic systems
 
 ## Education & Honors
 
@@ -106,5 +105,5 @@ Grounded in competitive mathematics, my work and studies focus on the intersecti
 ---
 
 <p align="center">
-  <sub>Open to academic discussions, research collaborations, and connecting with peers in Mathematics, AI, and Cryptography.</sub>
+  <sub>Open to academic discussions, research collaborations, and connecting with peers in Mathematics, and AI.</sub>
 </p>
