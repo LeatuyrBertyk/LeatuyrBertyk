@@ -24,14 +24,18 @@
 
 ## About
 
-I am an undergraduate student in the Honors Program, Faculty of Information Technology (FIT) at VNUHCM – University of Science (HCMUS).
+I am an undergraduate student in the **Honors Program, Faculty of Information Technology (FIT)** at **VNUHCM – University of Science (HCMUS)**. Coming from a background in Olympiad mathematics, I approach learning systematically and from first principles, valuing clarity, rigor, and honest reasoning over shortcuts. I also enjoy writing, as translating thoughts into structured exposition helps crystallize ideas and expose subtle flaws in my thinking.
 
-Grounded in competitive mathematics, my work and studies focus on the intersection of Pure-mathematics, Machine Learning, and Deep learning. I am driven by a commitment to rigorous theoretical foundations while building practical expertise across modern computing and AI systems.
+## Academic journey
+
+Upon entering university, I developed a deep interest in **Machine Learning**, inspired especially by the mathematical spirit of the **CS229** online course from Stanford University. Rather than treating models as black boxes, I prefer stripping each algorithm down to its most elementary mathematics and carefully deriving and proving every concept I study, a path that naturally led me into **Deep Learning**. Along the way, I also explored Cryptography, though I eventually realized it was not the direction that suited me best.
+
+Today, I am continuously strengthening my foundations and, anchored by mathematics, orienting myself toward in-depth research in **Artificial Intelligence**, focusing on **Machine Learning**, **Deep Learning**, and currently **Agentic AI**.
 
 ## Research & Academic interests
 
-- **Mathematics** - Algebra, Number Theory, Calculus, Probability & Statistics, and Linear algebra.
 - **Artificial Intelligence** - Machine Learning, Deep Learning and Agentic AI
+- **Mathematics** - Algebra, Number Theory, Calculus, Linear Algebra, Probability & Statistics, and Information Theory _(pursued to build theoretical foundations for AI rather than as a pure mathematics specialization)_.
 
 ## Education & Honors
 
@@ -43,6 +47,10 @@ Grounded in competitive mathematics, my work and studies focus on the intersecti
 
 ## Technical stack
 
+Beyond research, I am passionate about tinkering with technology and continually refining my workflow to improve productivity. I gravitate toward lightweight, fast, and resource-efficient tools, even when they come with a steep learning curve. After more than a year of hands-on configuration and iteration, I have become deeply proficient with **Neovim**, **Tmux**, **Fish**, **Git**, and **Zed**, weaving them into a cohesive **dotfiles** ecosystem for a lean, ergonomic, and highly optimized workspace.
+
+For writing and documentation, I prefer drafting everything in **Markdown** because it is clean, fast, lightweight, and effortless to work with. Whenever I need polished formatting, I apply my own pre-built **Quarto** and **Typst** templates, or export directly with **Pandoc**, keeping the entire publishing workflow remarkably fast.
+
 **Languages**
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -51,6 +59,7 @@ Grounded in competitive mathematics, my work and studies focus on the intersecti
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+![Typst](https://img.shields.io/badge/Typst-239DAD?style=for-the-badge&logo=typst&logoColor=white)
 ![Quarto](https://img.shields.io/badge/Quarto-39729E?style=for-the-badge&logo=quarto&logoColor=white)
 
 **ML & Scientific computing**
@@ -61,14 +70,29 @@ Grounded in competitive mathematics, my work and studies focus on the intersecti
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Conda](https://img.shields.io/badge/Conda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 **Tools & Environment**
 
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
+![Lazygit](https://img.shields.io/badge/Lazygit-D94F30?style=for-the-badge)
+![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
 ![Vim](https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white)
 ![Zed](https://img.shields.io/badge/Zed-084CCF?style=for-the-badge&logo=zedindustries&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
+![Tmux](https://img.shields.io/badge/Tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white)
+![Fish](https://img.shields.io/badge/Fish-4AAE47?style=for-the-badge&logo=fishshell&logoColor=white)
+![Kitty](https://img.shields.io/badge/Kitty-3B2F2F?style=for-the-badge&logo=kitty&logoColor=white)
+![WezTerm](https://img.shields.io/badge/WezTerm-4E49EE?style=for-the-badge&logo=wezterm&logoColor=white)
+![Alacritty](https://img.shields.io/badge/Alacritty-F46D01?style=for-the-badge&logo=alacritty&logoColor=white)
+![Yazi](https://img.shields.io/badge/Yazi-C98A00?style=for-the-badge)
+![Dotfiles](https://img.shields.io/badge/Dotfiles-3B4252?style=for-the-badge)
+![Pandoc](https://img.shields.io/badge/Pandoc-183055?style=for-the-badge&logo=pandoc&logoColor=white)
 
 ## GitHub analytics
 
