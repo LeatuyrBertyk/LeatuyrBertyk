@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img alt="Gia-Loc Phan (@LeatuyrBertyk) — Mathematics, Artificial Intelligence, and Cryptography" src="./assets/banner-light.svg" width="100%">
+    <img alt="Gia-Loc Phan (@LeatuyrBertyk) — Mathematics, and Artificial Intelligence" src="./assets/banner-light.svg" width="100%">
   </picture>
 </p>
 
